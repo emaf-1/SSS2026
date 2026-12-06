@@ -1,9 +1,10 @@
-# Stage 1: Angular Build 
+# Stage 1: Angular Build
 FROM node AS build
 WORKDIR /app
 COPY . .
 RUN npm i
 RUN ./node_modules/.bin/ng build
+RUN mkdir -p /app/out && cp -r $(dirname $(find /app/dist -name index.html | head -n 1))/* /app/out/
 
 # Stage 2: Runtime Nginx
 FROM nginx:alpine
