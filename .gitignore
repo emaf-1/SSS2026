@@ -1,0 +1,48 @@
+# === macOS System Files ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# === IDE & Editors ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Environment & Secrets ===
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# === Logs & Temporary Files ===
+*.log
+npm-debug.log*
+tmp/
+temp/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# === Node.js / Frontend ===
+node_modules/
+dist/
+build/
+
+# === Java / Maven / Gradle ===
+target/
+*.class
+*.jar
+*.war
+.gradle/
