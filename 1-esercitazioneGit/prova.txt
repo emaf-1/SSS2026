@@ -1,2 +1,2 @@
-riga 1: versione iniziale
+riga 1: modifica da branch main
 riga 2: testo di base
