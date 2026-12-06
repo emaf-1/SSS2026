@@ -1,0 +1,2 @@
+riga 1: versione iniziale
+riga 2: testo di base
