@@ -1,0 +1,20 @@
+services:
+  backend:
+    image: banking-backend
+    expose:
+      - "8000"
+
+  frontend:
+    image: banking-frontend
+    expose:
+      - "80"
+    depends_on:
+      - backend
+
+  reverse-proxy:
+    image: banking-reverse-proxy
+    ports:
+      - "80:80"
+    depends_on:
+      - frontend
+      - backend
