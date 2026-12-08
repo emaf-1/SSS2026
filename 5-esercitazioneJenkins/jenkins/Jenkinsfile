@@ -1,0 +1,27 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Build frontend') {
+            steps {
+                dir('4-esercitazioneDockerCompose/frontend') {
+                    sh 'docker build -t banking-frontend -f Dockerfile .'
+                }
+            }
+        }
+
+        stage('Build backend') {
+            steps {
+                dir('4-esercitazioneDockerCompose/backend') {
+                    sh 'docker build -t banking-backend -f Dockerfile .'
+                }
+            }
+        }
+    }
+}
